@@ -107,14 +107,6 @@
       "l2_pass_rate": 0.65
     },
     {
-      "name": "🐯小虎斑线路",
-      "url": "http://hb.xn--yet24tmq1a.site:25252/%E4%BB%85%E4%BE%9B%E6%B5%8B%E8%AF%95",
-      "sites": 147,
-      "type3": 145,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "❤️天天开心",
       "url": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json",
       "sites": 126,
@@ -187,6 +179,62 @@
       "l2_pass_rate": 0.091
     },
     {
+      "name": "🚀无邪┃摸鱼线路",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.cc",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀无邪┃摸鱼备用",
+      "url": "http://fish.y456y.com",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "y456y摸鱼镜像",
+      "url": "http://www.y456y.com",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "摸鱼儿top镜像",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀游魂┃摸鱼线路",
+      "url": "https://www.iyouhun.com/tv/my",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🐟摸鱼接口 ┃ 4K极速 [在线]",
+      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "摸鱼接口【apkck.top】",
+      "url": "https://6800.kstore.vip/fish.json",
+      "sites": 101,
+      "type3": 101,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
       "name": "cluntop-box聚合",
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
       "sites": 100,
@@ -203,62 +251,6 @@
       "l2_pass_rate": 0.65
     },
     {
-      "name": "🚀无邪┃摸鱼线路",
-      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.cc",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🚀无邪┃摸鱼备用",
-      "url": "http://fish.y456y.com",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "y456y摸鱼镜像",
-      "url": "http://www.y456y.com",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "摸鱼儿top镜像",
-      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🚀游魂┃摸鱼线路",
-      "url": "https://www.iyouhun.com/tv/my",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🐟摸鱼接口 ┃ 4K极速 [在线]",
-      "url": "http://xn--ihqu10cn4c.xn--v4q818bf34b.top",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "摸鱼接口【apkck.top】",
-      "url": "https://6800.kstore.vip/fish.json",
-      "sites": 99,
-      "type3": 99,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
       "name": "叙白王二小支持弹幕",
       "url": "https://www.ls660.com/TV/wangxiaoer.json",
       "sites": 98,
@@ -269,6 +261,30 @@
     {
       "name": "🚀无邪┃王二小线路",
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
+      "sites": 97,
+      "type3": 97,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀无邪┃王二小备用",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "sites": 97,
+      "type3": 97,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "kstore-wex",
+      "url": "https://9280.kstore.space/wex.json",
+      "sites": 97,
+      "type3": 97,
+      "jar_kb": 64.0,
+      "l2_pass_rate": null
+    },
+    {
+      "name": "🚀游魂┃王二小线路",
+      "url": "https://www.iyouhun.com/tv/wex",
       "sites": 97,
       "type3": 97,
       "jar_kb": 64.0,
@@ -379,22 +395,6 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "dxawi",
-      "url": "https://dxawi.github.io/0/0.json",
-      "sites": 48,
-      "type3": 45,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
-    },
-    {
-      "name": "🚀游魂┃牛播一",
-      "url": "https://www.iyouhun.com/tv/nb",
-      "sites": 48,
-      "type3": 45,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 0.667
-    },
-    {
       "name": "252035-FongMi接口",
       "url": "https://www.252035.xyz/z/FongMi.json",
       "sites": 43,
@@ -411,7 +411,7 @@
       "l2_pass_rate": 0.75
     },
     {
-      "name": "菜妮丝💜线路",
+      "name": "菜妮丝",
       "url": "https://tv.xn--yhqu5zs87a.top",
       "sites": 37,
       "type3": 36,
@@ -419,7 +419,7 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "菜妮丝TV",
+      "name": "菜妮丝💜线路",
       "url": "https://tv.xn--yhqu5zs87a.top",
       "sites": 37,
       "type3": 36,
@@ -459,6 +459,14 @@
       "l2_pass_rate": 1.0
     },
     {
+      "name": "124IP-c1接口",
+      "url": "http://124.71.19.220/c/1",
+      "sites": 33,
+      "type3": 32,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 1.0
+    },
+    {
       "name": "茄子接口【apkck.top】",
       "url": "https://700sjro44343.vicp.fun/eggp/qzku/tv.json",
       "sites": 33,
@@ -473,14 +481,6 @@
       "type3": 27,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.667
-    },
-    {
-      "name": "124IP-c1接口",
-      "url": "http://124.71.19.220/c/1",
-      "sites": 28,
-      "type3": 27,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
     }
   ]
 }

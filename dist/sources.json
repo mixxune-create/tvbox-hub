@@ -237,16 +237,16 @@
     {
       "name": "cluntop-box聚合",
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
-      "sites": 100,
-      "type3": 72,
+      "sites": 99,
+      "type3": 71,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.65
     },
     {
       "name": "🚀5-Clun在线",
       "url": "https://clun.top/box.json",
-      "sites": 100,
-      "type3": 72,
+      "sites": 99,
+      "type3": 71,
       "jar_kb": 64.0,
       "l2_pass_rate": 0.65
     },
@@ -275,16 +275,8 @@
       "l2_pass_rate": null
     },
     {
-      "name": "kstore-wex",
-      "url": "https://9280.kstore.space/wex.json",
-      "sites": 97,
-      "type3": 97,
-      "jar_kb": 64.0,
-      "l2_pass_rate": null
-    },
-    {
-      "name": "🚀游魂┃王二小线路",
-      "url": "https://www.iyouhun.com/tv/wex",
+      "name": "放牛娃💜线路",
+      "url": "http://tv.999888987.xyz",
       "sites": 97,
       "type3": 97,
       "jar_kb": 64.0,
@@ -395,6 +387,22 @@
       "l2_pass_rate": 1.0
     },
     {
+      "name": "dxawi",
+      "url": "https://dxawi.github.io/0/0.json",
+      "sites": 48,
+      "type3": 45,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.667
+    },
+    {
+      "name": "🚀游魂┃牛播一",
+      "url": "https://www.iyouhun.com/tv/nb",
+      "sites": 48,
+      "type3": 45,
+      "jar_kb": 64.0,
+      "l2_pass_rate": 0.667
+    },
+    {
       "name": "252035-FongMi接口",
       "url": "https://www.252035.xyz/z/FongMi.json",
       "sites": 43,
@@ -411,7 +419,7 @@
       "l2_pass_rate": 0.75
     },
     {
-      "name": "菜妮丝",
+      "name": "菜妮丝💜线路",
       "url": "https://tv.xn--yhqu5zs87a.top",
       "sites": 37,
       "type3": 36,
@@ -419,7 +427,7 @@
       "l2_pass_rate": 1.0
     },
     {
-      "name": "菜妮丝💜线路",
+      "name": "菜妮丝TV",
       "url": "https://tv.xn--yhqu5zs87a.top",
       "sites": 37,
       "type3": 36,
@@ -439,14 +447,6 @@
       "url": "https://www.iyouhun.com/tv/lns",
       "sites": 37,
       "type3": 36,
-      "jar_kb": 64.0,
-      "l2_pass_rate": 1.0
-    },
-    {
-      "name": "二月红",
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "sites": 34,
-      "type3": 33,
       "jar_kb": 64.0,
       "l2_pass_rate": 1.0
     },

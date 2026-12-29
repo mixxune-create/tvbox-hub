@@ -1,11 +1,5 @@
 [
   {
-    "date": "10-30 10:30",
-    "available": 221,
-    "lines_total": 245,
-    "avg_total_ms": 1419.2
-  },
-  {
     "date": "10-30 22:13",
     "available": 227,
     "lines_total": 246,
@@ -358,5 +352,11 @@
     "available": 229,
     "lines_total": 247,
     "avg_total_ms": 544.0
+  },
+  {
+    "date": "12-29 03:52",
+    "available": 230,
+    "lines_total": 247,
+    "avg_total_ms": 411.9
   }
 ]
